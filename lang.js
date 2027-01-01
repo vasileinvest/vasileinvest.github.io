@@ -474,6 +474,7 @@ const D=[["Страница для людей","Pagina pentru oameni","Public pa
 ["Перед Нью-Йорком","Înainte de New York","Before New York"],
 ["Итог дня","Rezultatul zilei","Day summary"],
 ["Недельные данные: пн, ср, пт","Date săptămânale: lu, mi, vi","Weekly data: Mon, Wed, Fri"],
+["Ссылка на страницу внизу каждого поста","Linkul paginii la sfârșitul fiecărei postări","Page link at the end of every post"],
 ["Итоги недели, когда вышел новый отчёт","Rezultatele săptămânii, când apare un raport nou","Week summary when a new report is out"],
 ["Итоги недели","Rezultatele săptămânii","Week summary"],
 ["За полчаса до важных новостей","Cu o jumătate de oră înainte de știri importante","Half an hour before important news"],
